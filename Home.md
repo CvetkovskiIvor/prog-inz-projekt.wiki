@@ -1,0 +1,15 @@
+# _Ideja projekta_
+Inicijalna ideja za provedbu ovog projekta bila nam je izrada društvene mreže na kojoj će igrači računalnih igara moći razmijenjivati iskustva komunicirati s ostalim članovima i pratiocima određenih zajednica. Svaki će korisnik moći imati svoju personaliziranu stranicu profila na kojoj će moći istaknuti fotografiju profila, naslovnu fotografiju te prostor za detalje o sebi. Korisnici koji su međusobno na listi prijatelja će moći razmijenjivati poruke. Svaki će korisnik na početnoj stranici imati mogućnost prijave i registracije na ovu gaming stranicu. Početna stranica biti će feed na kojemu će se prikazivati relevantni sadržaji s obzirom na to koje stranice ili zajednice korisnik prati.
+##  _Kompetencije i zahtjevi za izradu_
+S obzirom na to da smo se u ovom projektu odlučili za izradu web-aplikacije bilo nam je potrebno predznanje iz određenih programskih jezika, kao što su JavaScript, CSS, HTML i drugi. Kako bi lakše pristupili izradi, odlučili smo se koristiti React-om, Node.js-om, Express-om i MongoDB-om.
+# _Proces izrade_
+## Update 16.4.2022.
+Na samom početku izradili smo 5 issue-a na GitHub-u.
+1. Izrada Navbar-a
+2. Community header
+3. Izrada login page-a
+4. Content template
+5. Profil za korisnike
+Podijelili smo zadatke među članovima te smo krenuli s izradom. U pisanju koda i izradi sastavnica web stranice koristili smo se stranicom Material UI koja nam je znatno olakšala sa slaganjem komponenata unutar određenog view-a.
+Na početku smo izradili prvu verziju navbara u kojemu smo ukomponirali login i sign up pop-up windows. Nastavili smo s razvijanjem stranice profila u kojoj smo dodali prostore za postavljanje i uploadanje fotografije profila i naslovnice te text box unutar kojega je moguće pisati i pohraniti promjene a ima svrhu About sekcije unutar profilne stranice.
+Trenutno se bavimo frontend-om te stranica još nije poprimila funkcionalnosti, ali uskoro ćemo se i time početi baviti. Sada smo u fazi usavršavanja izgleda stranica te dodavanja komponenti za koje mislimo da će nam kasnije korisiti te kojima ćemo kasnije dodijeliti i određenu funkcionalnost.
