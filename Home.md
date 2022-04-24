@@ -15,3 +15,10 @@ Na početku smo izradili prvu verziju navbara u kojemu smo ukomponirali login i 
 Trenutno razvijamo te stranica još nije poprimila funkcionalnosti, ali uskoro ćemo se i time početi baviti. Sada smo u fazi usavršavanja izgleda stranica te dodavanja komponenti za koje mislimo da će nam kasnije korisiti te kojima ćemo kasnije dodijeliti i određenu funkcionalnost.
 ## Update 22.4.2022.
 Prethodnih dana radili smo na završnim stavkama frontenda te smo u projekt uključili većinu sadržaja za kojeg nam sada slijedi pridodavanje funkcionalnosti tj. programiranje backenda. Konkretno za razvijanje backenda odlučili smo se za node.js i data platform MongoDB. Za inicijalizaciju bilo je potrebno preuzeti nužne dependency-e, zatim omogućiti spajanja aplikacije s bazom podataka te definirati funkcije za dohvaćanje i slanje podataka u bazu. Uslijedila je implementacija te funkcionalnosti komunikacije u frontendu.
+
+Članovima grupe dodijeljeni su sljedeći zadaci:
+1. Redizajn navbar-a
+2. Omogućiti povlačenje podataka iz backend-a(nastavak)
+3. Dizajn community page-a
+4. Dizajn profile page-a
+5. Dizajn home page-a
