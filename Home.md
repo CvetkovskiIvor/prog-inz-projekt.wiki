@@ -30,10 +30,7 @@ U sljedećem dijelu koda prikazani su reduceri koji primaju action-e koji su do�
             case 'DISLIKE':
                 return posts.map((post) => (post.id === action.payload.id ? action.payload : post));
             default:
-                return posts;
-                    
-        }
-    }`
+                return posts;`
 
 Članovima grupe dodijeljeni su sljedeći zadaci:
 1. Redizajn navbar-a
