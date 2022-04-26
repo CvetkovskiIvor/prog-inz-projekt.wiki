@@ -33,7 +33,7 @@ U sljedećem dijelu koda prikazani su reduceri koji primaju action-e koji su do�
                 return posts;
                     
         }
-    };```
+    };``
 
 Članovima grupe dodijeljeni su sljedeći zadaci:
 1. Redizajn navbar-a
