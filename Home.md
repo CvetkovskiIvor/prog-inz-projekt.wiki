@@ -19,7 +19,7 @@ Prethodnih dana radili smo na završnim stavkama frontenda te smo u projekt uklj
 
 U sljedećem dijelu koda prikazani su reduceri koji primaju action-e koji su došli iz frontend-a. Kada dođe do promjene, ovim funkcijama se promjene prosljeđuje u bazu podataka gdje se postojeći podaci izmjenjuju i poprimaju nove vrijednosti.
 
-`export default (posts = [], action)=>{
+  export default (posts = [], action)=>{
         switch(action.type){
             case 'FETCH_ALL':
                 return action.payload;
@@ -30,7 +30,10 @@ U sljedećem dijelu koda prikazani su reduceri koji primaju action-e koji su do�
             case 'DISLIKE':
                 return posts.map((post) => (post.id === action.payload.id ? action.payload : post));
             default:
-                return posts;`
+                return posts;
+                    
+        }
+    };
 
 Članovima grupe dodijeljeni su sljedeći zadaci:
 1. Redizajn navbar-a
