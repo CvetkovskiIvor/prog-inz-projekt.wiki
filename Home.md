@@ -17,6 +17,24 @@ Trenutno razvijamo te stranica još nije poprimila funkcionalnosti, ali uskoro �
 ## Update 22.4.2022.
 Prethodnih dana radili smo na završnim stavkama frontenda te smo u projekt uključili većinu sadržaja za kojeg nam sada slijedi pridodavanje funkcionalnosti tj. programiranje backenda. Konkretno za razvijanje backenda odlučili smo se za node.js i data platform MongoDB. Za inicijalizaciju bilo je potrebno preuzeti nužne dependency-e, zatim omogućiti spajanja aplikacije s bazom podataka te definirati funkcije za dohvaćanje i slanje podataka u bazu. Uslijedila je implementacija te funkcionalnosti komunikacije u frontendu.
 
+U sljedećem dijelu koda prikazani su reduceri koji primaju action-e koji su došli iz frontend-a. Kada dođe do promjene, ovim funkcijama se promjene prosljeđuje u bazu podataka gdje se postojeći podaci izmjenjuju i poprimaju nove vrijednosti.
+
+`export default (posts = [], action)=>{
+        switch(action.type){
+            case 'FETCH_ALL':
+                return action.payload;
+            case 'CREATE':
+                return[...posts, action.payload];
+            case 'LIKE':
+                return posts.map((post) => (post.id === action.payload.id ? action.payload : post));
+            case 'DISLIKE':
+                return posts.map((post) => (post.id === action.payload.id ? action.payload : post));
+            default:
+                return posts;
+                    
+        }
+    };`
+
 Članovima grupe dodijeljeni su sljedeći zadaci:
 1. Redizajn navbar-a
 2. Omogućiti povlačenje podataka iz backend-a(nastavak)
