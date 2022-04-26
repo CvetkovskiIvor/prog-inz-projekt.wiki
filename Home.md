@@ -11,6 +11,7 @@ Na samom početku izradili smo 5 issue-a na GitHub-u.
 4. Content template
 5. Profil za korisnike
 Podijelili smo zadatke među članovima te smo krenuli s izradom. U pisanju koda i izradi sastavnica web stranice koristili smo se stranicom Material UI koja nam je znatno olakšala sa slaganjem komponenata unutar određenog view-a.
+Prije početka samog rada na aplikaciji izradili smo WBS i PERT dijagrame koji prikazuju plan i ideju kreiranja naše stranice te težinu i međusobni utjecaj zadataka.
 Na početku smo izradili prvu verziju navbara u kojemu smo ukomponirali login i sign up pop-up windows. Nastavili smo s razvijanjem stranice profila u kojoj smo dodali prostore za postavljanje i uploadanje fotografije profila i naslovnice te text box unutar kojega je moguće pisati i pohraniti promjene a ima svrhu About sekcije unutar profilne stranice.
 Trenutno razvijamo te stranica još nije poprimila funkcionalnosti, ali uskoro ćemo se i time početi baviti. Sada smo u fazi usavršavanja izgleda stranica te dodavanja komponenti za koje mislimo da će nam kasnije korisiti te kojima ćemo kasnije dodijeliti i određenu funkcionalnost.
 ## Update 22.4.2022.
@@ -22,3 +23,6 @@ Prethodnih dana radili smo na završnim stavkama frontenda te smo u projekt uklj
 3. Dizajn community page-a
 4. Dizajn profile page-a
 5. Dizajn home page-a
+
+## Update 26.4.2022
+Prethodnih nekoliko dana smo se bavili zadanim issue-ima. Navbar poprima novi dizajn, a baza podataka je spojena s aplikacijom stoga kada se u frontendu dodaje objava, ona se sa svim svojim svojstvima sprema u bazu podataka. Unutar nje je uvijek moguće vidjeti podatke o objavi(autor, tekstualni i slikovni sadržaj te oznake "sviđa mi se" i "ne sviđa mi se"). Intenzivno se radi na izgledu home page-a. Na home page-u, objave se nižu jedna ispod druge s obzirom na stanje u bazi podataka. Dizajn community i profile page-a su još uvijek u fazi razvoja te im se finalizira izgled i dodaje funkcionalnost.
