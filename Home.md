@@ -18,7 +18,7 @@ Trenutno razvijamo te stranica još nije poprimila funkcionalnosti, ali uskoro �
 ## Update 22.4.2022.
 Prethodnih dana radili smo na završnim stavkama frontenda te smo u projekt uključili većinu sadržaja za kojeg nam sada slijedi pridodavanje funkcionalnosti tj. programiranje backenda. Konkretno za razvijanje backenda odlučili smo se za Express, Node.js i data platform MongoDB. Za inicijalizaciju bilo je potrebno preuzeti nužne dependency-e, zatim omogućiti spajanja aplikacije s bazom podataka te definirati funkcije za dohvaćanje i slanje podataka u bazu. Uslijedila je implementacija te funkcionalnosti komunikacije u frontendu.
 
-U sljedećem dijelu koda prikazani su reduceri koji primaju action-e koji su došli iz frontend-a. Kada dođe do promjene, ovim funkcijama se promjene prosljeđuje u bazu podataka gdje se postojeći podaci izmjenjuju i poprimaju nove vrijednosti.
+U sljedećem dijelu koda prikazani su reduceri koji primaju trenutno stanje iz store-a i action koji dolazi iz frontend-a. Kada dođe do promjene, ovim funkcijama se promjene prosljeđuje u store gdje se postojeće stanje zamijenjuje novim stanjem koje je izmijenjeno u reducerima.
 ```
      export default (posts = [], action)=>{
         switch(action.type){
