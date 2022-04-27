@@ -10,6 +10,7 @@ Na samom početku izradili smo 5 issue-a na GitHub-u.
 3. Izrada login page-a
 4. Content template
 5. Profil za korisnike
+
 Podijelili smo zadatke među članovima te smo krenuli s izradom. U pisanju koda i izradi sastavnica web stranice koristili smo se stranicom Material UI koja nam je znatno olakšala sa slaganjem komponenata unutar određenog view-a.
 Prije početka samog rada na aplikaciji izradili smo WBS i PERT dijagrame koji prikazuju plan i ideju kreiranja naše stranice te težinu i međusobni utjecaj zadataka.
 Na početku smo izradili prvu verziju navbara u kojemu smo ukomponirali login i sign up pop-up windows. Nastavili smo s razvijanjem stranice profila u kojoj smo dodali prostore za postavljanje i uploadanje fotografije profila i naslovnice te text box unutar kojega je moguće pisati i pohraniti promjene a ima svrhu About sekcije unutar profilne stranice.
