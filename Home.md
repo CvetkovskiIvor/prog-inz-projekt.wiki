@@ -46,7 +46,7 @@ U sljedećem dijelu koda prikazani su reduceri koji primaju trenutno stanje iz s
 ## Update 26.4.2022.
 Prethodnih nekoliko dana smo se bavili zadanim issue-ima. Navbar poprima novi dizajn, a baza podataka je spojena s aplikacijom stoga kada se u frontendu dodaje objava, ona se sa svim svojim svojstvima sprema u bazu podataka. Unutar nje je uvijek moguće vidjeti podatke o objavi(autor, tekstualni i slikovni sadržaj te oznake "sviđa mi se" i "ne sviđa mi se"). Intenzivno se radi na izgledu home page-a. Na home page-u, objave se nižu jedna ispod druge s obzirom na stanje u bazi podataka. Dizajn community i profile page-a su još uvijek u fazi razvoja te im se finalizira izgled i dodaje funkcionalnost.
 
-## Update 26.4.2022.
+## Update 22.5.2022.
 U daljnjem razvijanju aplikacije posvećujemo se funkcionalnosti login-a i signup-a te se riješavaju bugovi.
 Također su formirani novi zadaci:
 1. Redizajn input forme
