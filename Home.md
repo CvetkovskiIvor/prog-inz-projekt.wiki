@@ -11,6 +11,7 @@ Na samom početku izradili smo 5 issue-a na GitHub-u.
 4. Content template
 5. Profil za korisnike
 
+
 Podijelili smo zadatke među članovima te smo krenuli s izradom. U pisanju koda i izradi sastavnica web stranice koristili smo se stranicom Material UI koja nam je znatno olakšala sa slaganjem komponenata unutar određenog view-a.
 Prije početka samog rada na aplikaciji izradili smo WBS i PERT dijagrame koji prikazuju plan i ideju kreiranja naše stranice te težinu i međusobni utjecaj zadataka.
 Na početku smo izradili prvu verziju navbara u kojemu smo ukomponirali login i sign up pop-up windows. Nastavili smo s razvijanjem stranice profila u kojoj smo dodali prostore za postavljanje i uploadanje fotografije profila i naslovnice te text box unutar kojega je moguće pisati i pohraniti promjene a ima svrhu About sekcije unutar profilne stranice.
@@ -56,3 +57,6 @@ Također su formirani novi zadaci:
 5. Dodati komentare na post
 6. Dinamični navbar
 7. Kreirati tablicu za komentare i povezati sa stranicom
+
+## Update 5.6.2022.
+U prethodna 2 tjedna input forma za dodavanje novih objava poprimila je potpuno novi dizajn i funkcionalnost, razvijen je prototip funkcionalnog search bar-a u Navbaru te je naslovnoj stranici dodan back to top button. Radi se na dovršavanju funkcionalnosti dodavanja komentara pojedinim objavama te njihovim adekvatnim prikazom ispod objava. Pored prethodno navedenih zadanih issue-a preostaju nam još sitne preinake izgleda stranica i usklađivanje rada kako bi aplikacija funkcionirala ispravno u svim slučajevima.
